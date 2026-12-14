@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dice Roll</title>
+</head>
+
+<body>
+    <img src="one.png" alt="dice" height="100px" id="dice" />
+    <br><br>
+    <button type="button" onclick="rollDice()">Roll The Dice</button>
+    <script>
+        const diceImg = document.getElementById("dice");
+        function rollDice() {
+            min = 1;
+            max = 7;
+            const randomNumber = Math.floor(Math.random() * (max - min)) + min;
+            console.log(randomNumber);
+            if (randomNumber === 1) {
+                diceImg.src = "one.png";
+            } else if (randomNumber === 2) {
+                diceImg.src = "two.png";
+            } else if (randomNumber === 3) {
+                diceImg.src = "three.png";
+            } else if (randomNumber === 4) {
+                diceImg.src = "four.png";
+            } else if (randomNumber === 5) {
+                diceImg.src = "five.png";
+            } else if (randomNumber === 6) {
+                diceImg.src = "six.png";
+            }
+        }
+    </script>
+</body>
+
+</html>
